@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "No.7 Restaurant",
+    "address": "Kingsway Road, Maseru, Lesotho",
+    "city": "Maseru",
+    "category": "Fine Dining",
+    "capacity": 80,
+    "image_url": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80"
+  },
+ {
+  "id": "2",
+  "name": "Pizza Den Maseru",
+  "address": "Main South Road, Maseru, Lesotho",
+  "city": "Maseru",
+  "category": "Fast Food",
+  "capacity": 60,
+  "image_url": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=800&q=80"
+},
+  {
+    "id": "3",
+    "name": "Victoria Hotel Restaurant",
+    "address": "Kingsway Ave, Maseru, Lesotho",
+    "city": "Maseru",
+    "category": "Hotel Dining",
+    "capacity": 100,
+    "image_url": "https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=800&q=80"
+  }
+]

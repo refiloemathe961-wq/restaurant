@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ls-1",
+    "name": "Pizza Den Maseru",
+    "address": "Kingsway Road, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.5,
+    "reviewCount": 87,
+    "imageUrl": "https://i.imgur.com/rF0RVuY.jpg"
+  },
+  {
+    "id": "ls-2",
+    "name": "No.7 Restaurant",
+    "address": "MF Street, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.3,
+    "reviewCount": 76,
+    "imageUrl": "https://i.imgur.com/6P5n2lG.jpg"
+  },
+  {
+    "id": "ls-3",
+    "name": "The Blue Roof Restaurant",
+    "address": "Ha Thetsane, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.1,
+    "reviewCount": 32,
+    "imageUrl": "https://i.imgur.com/8KcFzOi.jpg"
+  },
+  {
+    "id": "ls-4",
+    "name": "Cafe de Paris",
+    "address": "Kingsway, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.0,
+    "reviewCount": 58,
+    "imageUrl": "https://i.imgur.com/NYUxqgL.jpg"
+  },
+  {
+    "id": "ls-5",
+    "name": "Ristorante Italia",
+    "address": "Airport Road, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.5,
+    "reviewCount": 21,
+    "imageUrl": "https://i.imgur.com/Ee9FzvO.jpg"
+  },
+  {
+    "id": "ls-6",
+    "name": "Maseru Lounge",
+    "address": "Kingsway, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 3.9,
+    "reviewCount": 19,
+    "imageUrl": "https://i.imgur.com/D91lV9C.jpg"
+  },
+  {
+    "id": "ls-7",
+    "name": "La Dolce Vita",
+    "address": "Mahlabatheng Road, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.2,
+    "reviewCount": 26,
+    "imageUrl": "https://i.imgur.com/zWZ5sHx.jpg"
+  },
+  {
+    "id": "ls-8",
+    "name": "The Olive Garden Maseru",
+    "address": "Riverside Drive, Maseru, Lesotho",
+    "city": "Maseru",
+    "rating": 4.4,
+    "reviewCount": 33,
+    "imageUrl": "https://i.imgur.com/z0TVAAs.jpg"
+  }
+]
